@@ -13,7 +13,7 @@ I’m a Professor of Physics with a passion for leveraging Python and computatio
 - **Background:** Physics & Machine Learning
 <!-- - **Research Experience:** --> 
 <!--  - Formerly at **CONAE** (Argentinian Space Agency) and **INTA** (National Institute of Agricultural Technology), working on SAR measurement calibration projects. -->
-- **ORCID:** [0009-0006-8783-826](https://orcid.org/0009-0006-8783-826)
+- **ORCID:** [0009-0006-8783-8261](https://orcid.org/0009-0006-8783-8261)
 
 ---
 
